@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="&#1082;&#1072;&#1083;&#1100;&#1082;&#1091;&#1083;&#1103;&#1090;&#1086;&#1088;"/>
+        <attribute name="authors" value="Shahbazyan"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-18 12:51:27 "/>
+        <attribute name="created" value="U2hhaGJhenlhbjtIT01FLVBDOzIwMjYtMTEtMjc7IjAyOjMwOjAwICI7MjcwMw=="/>
+        <attribute name="edited" value="U2hhaGJhenlhbjtIT01FLVBDOzIwMjYtMTItMTg7IjEyOjUxOjI3ICI7ODsyODMy"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a, b, ntj" type="Real" array="False" size=""/>
+            <declare name="amal, davom" type="String" array="False" size=""/>
+            <assign variable="davom" expression="&quot;ha&quot;"/>
+            <while expression="davom == &quot;ha&quot;">
+                <output expression="&quot;birinchi son yozing&quot;" newline="True"/>
+                <input variable="a"/>
+                <output expression="&quot;ikkinchi son yozing&quot;" newline="True"/>
+                <input variable="b"/>
+                <output expression="&quot;amal yozing + - * /&quot;" newline="True"/>
+                <input variable="amal"/>
+                <while expression="amal != &quot;+&quot; AND amal != &quot;-&quot; AND amal != &quot;*&quot; AND amal != &quot;/&quot;">
+                    <output expression="&quot;amal notoqri kiritildi qaytaddan qiriting&quot;" newline="True"/>
+                    <input variable="amal"/>
+                </while>
+                <if expression="amal = &quot;+&quot;">
+                    <then>
+                        <assign variable="ntj" expression="a+b"/>
+                    </then>
+                    <else>
+                        <if expression="amal = &quot;-&quot;">
+                            <then>
+                                <assign variable="ntj" expression="a-b"/>
+                            </then>
+                            <else>
+                                <if expression="amal = &quot;*&quot;">
+                                    <then>
+                                        <assign variable="ntj" expression="a*b"/>
+                                    </then>
+                                    <else>
+                                        <if expression="amal = &quot;/&quot;">
+                                            <then>
+                                                <if expression="b = 0">
+                                                    <then>
+                                                        <output expression="&quot;sondi 0 ga bolib bolmaydi&quot;" newline="True"/>
+                                                        <breakpoint expression="" always="True"/>
+                                                    </then>
+                                                    <else>
+                                                        <assign variable="ntj" expression="a/b"/>
+                                                    </else>
+                                                </if>
+                                            </then>
+                                            <else>
+                                                <output expression="&quot;nimadur notogri ketdi&quot;" newline="True"/>
+                                                <breakpoint expression="" always="True"/>
+                                            </else>
+                                        </if>
+                                    </else>
+                                </if>
+                            </else>
+                        </if>
+                    </else>
+                </if>
+                <output expression="a&amp;&quot; &quot;&amp;amal&amp;&quot; &quot;&amp;b&amp;&quot; = &quot;&amp;ntj" newline="True"/>
+                <output expression="&quot;ishni davom ettirasimi ha/yoq&quot;" newline="True"/>
+                <input variable="davom"/>
+            </while>
+        </body>
+    </function>
+</flowgorithm>
